@@ -4,10 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="41c7d057-86a7-4d21-82af-6a582dbc00a6" name="Changes" comment="04장 스프링 부트 3과 테스트">
+    <list default="true" id="41c7d057-86a7-4d21-82af-6a582dbc00a6" name="Changes" comment="05장 데이터베이스 조작 ORM">
+      <change beforePath="$PROJECT_DIR$/.idea/gradle.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/hugminboot/kr/springbootdeveloper/Member.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/hugminboot/kr/springbootdeveloper/Member.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/hugminboot/kr/springbootdeveloper/MemberRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/hugminboot/kr/springbootdeveloper/MemberRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/application.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/data.sql" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data.sql" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -42,38 +43,39 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="package-info" />
         <option value="Interface" />
-        <option value="Class" />
         <option value="JUnit5 Test Class" />
+        <option value="Class" />
       </list>
     </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="chapter04" />
+        <entry key="$PROJECT_DIR$" value="chapter05" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "hugmin"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;hugmin&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/hugmin/SpringBoot3Backend.git",
-    "accountId": "090c1e58-917b-49b9-a76d-048c1a9b93b2"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/hugmin/SpringBoot3Backend.git&quot;,
+    &quot;accountId&quot;: &quot;090c1e58-917b-49b9-a76d-048c1a9b93b2&quot;
   }
-}]]></component>
+}</component>
   <component name="ProblemsViewState">
     <option name="selectedTabId" value="CurrentFile" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 2
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
   <component name="ProjectId" id="35JjQl4kwnCK0F3GwrV9orXq9Al" />
   <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="1" id="Add" />
@@ -85,6 +87,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "Downloaded.Files.Path.Enabled": "false",
+    "Gradle.BlogApiControllerTest.executor": "Run",
     "Gradle.Build SpringBoot3Backend.executor": "Run",
     "Gradle.JUnitCycleTest.executor": "Run",
     "Gradle.JUnitTest.executor": "Run",
@@ -109,7 +112,7 @@
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
     "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary": "JUnit5",
     "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.JUnit5": "",
-    "git-widget-placeholder": "chapter05",
+    "git-widget-placeholder": "chapter06",
     "junie.onboarding.icon.badge.shown": "true",
     "kotlin-language-version-configured": "true",
     "node.js.detected.package.eslint": "true",
@@ -133,11 +136,12 @@
       <recent name="" />
     </key>
     <key name="CreateTestDialog.RecentsKey">
+      <recent name="hugminboot.kr.springbootdeveloper.controller" />
       <recent name="hugminboot.kr.springbootdeveloper" />
     </key>
   </component>
-  <component name="RunManager" selected="Gradle.MemberRepositoryTest">
-    <configuration name="JUnitTest" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+  <component name="RunManager" selected="Spring Boot.SpringBootDeveloperApplication">
+    <configuration name="BlogApiControllerTest" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
       <ExternalSystemSettings>
         <option name="executionName" />
         <option name="externalProjectPath" value="$PROJECT_DIR$" />
@@ -150,7 +154,7 @@
           <list>
             <option value=":test" />
             <option value="--tests" />
-            <option value="&quot;JUnitTest&quot;" />
+            <option value="&quot;hugminboot.kr.springbootdeveloper.controller.BlogApiControllerTest&quot;" />
           </list>
         </option>
         <option name="vmOptions" />
@@ -264,11 +268,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Gradle.BlogApiControllerTest" />
         <item itemvalue="Gradle.MemberRepositoryTest" />
         <item itemvalue="Gradle.MemberRepositoryTest.getAllMembers" />
         <item itemvalue="Gradle.MemberRepositoryTest.deleteMemberById" />
         <item itemvalue="Gradle.Tests in 'SpringBoot3Backend'" />
-        <item itemvalue="Gradle.JUnitTest" />
       </list>
     </recent_temporary>
   </component>
@@ -288,6 +292,7 @@
       <option name="presentableId" value="Default" />
       <updated>1762835055155</updated>
       <workItem from="1762835056131" duration="8160000" />
+      <workItem from="1762845341149" duration="4303000" />
     </task>
     <task id="LOCAL-00001" summary="02장 스프링 부트 3">
       <option name="closed" value="true" />
